@@ -49,3 +49,23 @@ python src/sentinellab/analyzer.py examples/teste-alerta.sample
 
 Resultado esperado: 5 falhas, 0 sucessos e um aviso para o IP
 192.0.2.10. O limite considera o arquivo inteiro, sem janela de tempo.
+
+
+## Exemplo com dois IPs
+
+O arquivo `examples/dois-ips.sample` contém seis falhas de autenticação:
+três do IP `192.0.2.10` e três do IP `192.0.2.20`.
+
+Com limite 5, nenhum IP gera aviso:
+
+```bash
+python src/sentinellab/analyzer.py examples/dois-ips.sample --limit 5
+```
+
+Com limite 3, ambos os IPs geram aviso:
+
+```bash
+python src/sentinellab/analyzer.py examples/dois-ips.sample --limit 3
+```
+
+O limite é aplicado separadamente a cada IP.
