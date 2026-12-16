@@ -1,0 +1,14 @@
+{
+  "linhas_analisadas": 6,
+  "falhas": 6,
+  "sucessos": 0,
+  "limite": 3,
+  "falhas_por_ip": {
+    "192.0.2.10": 3,
+    "192.0.2.20": 3
+  },
+  "ips_em_alerta": [
+    "192.0.2.10",
+    "192.0.2.20"
+  ]
+}

@@ -13,3 +13,9 @@ def conectar(db_path):
     conexao.execute("PRAGMA foreign_keys = ON")
 
     return conexao
+
+
+def salvar_analise(db_path,resultado):
+    conexao = conectar(db_path)
+    return conexao
+
